@@ -10,7 +10,7 @@
 # from inside a RUN layer. `harnessed update` sweeps these pins for staleness like any other.
 
 # Modern CLI replacements
-bat@0.26.1         # cat replacement
+bat@0.27.0         # cat replacement
 eza@0.23.5         # ls replacement
 sd@1.1.0           # sed replacement
 dua@2.46.0         # du replacement
